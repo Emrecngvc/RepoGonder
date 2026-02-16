@@ -1,0 +1,27 @@
+.logo {
+    width: 60px;
+    height: 60px;
+}
+
+.logo-text {
+    font-size: 14px;
+    font-weight: 600;
+    font-family: Arial;
+}
+
+.search-input {
+    border: none;
+    border-bottom: 1px solid lightblue;
+    padding: 5px 10px;
+    outline: none;
+    margin-right: 10px;
+}
+
+.icon {
+    margin-right: 10px;
+    font-size: 25px;
+}
+
+#root {
+    height: 100vh;
+}
